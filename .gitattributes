@@ -1,0 +1,2 @@
+# Keep Linux line endings so dev.sh runs in Codespaces after a Windows commit
+*.sh text eol=lf
